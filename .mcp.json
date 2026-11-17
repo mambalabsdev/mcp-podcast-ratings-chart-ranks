@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-podcast-ratings-chart-ranks": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-podcast-ratings-chart-ranks"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}

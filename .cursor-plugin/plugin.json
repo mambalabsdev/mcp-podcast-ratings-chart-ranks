@@ -1,0 +1,35 @@
+{
+  "name": "mcp-podcast-ratings-chart-ranks",
+  "displayName": "Podcast Ratings and Chart Ranks",
+  "version": "1.0.0",
+  "description": "MCP server for Podcast Ratings and Chart Ranks: Apple Podcasts ratings, rating counts, episode cadence, and chart ranks per show.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-podcast-ratings-chart-ranks",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "podcast",
+    "apple-podcasts",
+    "podcast-ratings",
+    "podcast-charts",
+    "audience",
+    "apify",
+    "mcp"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "podcast",
+    "apple-podcasts",
+    "podcast-ratings",
+    "podcast-charts",
+    "audience",
+    "apify",
+    "mcp"
+  ],
+  "mcpServers": ".mcp.json"
+}
