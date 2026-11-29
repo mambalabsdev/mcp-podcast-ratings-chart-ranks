@@ -214,7 +214,7 @@ server.registerTool(
       "Look up podcasts on Apple Podcasts by URL, ID, RSS feed, or name. Returns one row per show with star rating, rating count, star split, episode count, update frequency, days since the last episode, and Top Podcasts chart ranks by country and genre.",
     annotations: {
       title: "Get podcast ratings and chart ranks",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
