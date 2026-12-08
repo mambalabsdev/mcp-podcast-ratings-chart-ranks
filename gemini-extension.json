@@ -1,0 +1,25 @@
+{
+  "name": "mcp-podcast-ratings-chart-ranks",
+  "version": "1.0.3",
+  "description": "MCP server for Podcast Ratings and Chart Ranks: Apple Podcasts ratings, rating counts, episode cadence, and chart ranks per show.",
+  "mcpServers": {
+    "mcp-podcast-ratings-chart-ranks": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-podcast-ratings-chart-ranks"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
