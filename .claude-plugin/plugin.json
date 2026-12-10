@@ -1,0 +1,49 @@
+{
+  "name": "mamba-podcast-ratings-chart-ranks",
+  "displayName": "Podcast Ratings and Chart Ranks",
+  "version": "1.0.3",
+  "description": "MCP server for Podcast Ratings and Chart Ranks: Apple Podcasts ratings, rating counts, episode cadence, and chart ranks per show.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/podcast-ratings-chart-ranks",
+  "repository": "https://github.com/mambalabsdev/mcp-podcast-ratings-chart-ranks",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "podcast",
+    "apple-podcasts",
+    "podcast-ratings",
+    "podcast-charts",
+    "audience",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/podcast-ratings-chart-ranks",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-podcast-ratings-chart-ranks/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-podcast-ratings-chart-ranks": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-podcast-ratings-chart-ranks@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
