@@ -226,6 +226,7 @@ server.registerTool(
       genre_charts: z.boolean().optional().describe("true (default): also check the Top Podcasts chart of each genre the show is listed in, not only the overall chart."),
       max_genre_charts: z.number().optional().describe("0 to 100. Default 30. Each chart country and genre pair is one chart read; this caps how many genre charts a run reads."),
       dedupe: z.boolean().optional().describe("true (default): a show already returned in this run is left out and not charged."),
+      state_key: z.string().optional().describe("Optional. Names the history, for example my-shows-weekly. With it, each show row adds previous_best_chart_rank, chart_rank_change (positive means it moved up), ratings_added_since_last_run, and previous_check_at. Empty keeps no history."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount."),
     },
   },
