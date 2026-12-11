@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Podcast Ratings and Chart Ranks actor on Apify. Podcast audience signals as rows.
 
+![Podcast Ratings and Chart Ranks output sample](docs/screenshots/podcast-ratings-chart-ranks.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
